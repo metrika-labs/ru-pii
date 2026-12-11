@@ -1,3 +1,5 @@
+![RU PII](media/banner.png)
+
 [![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-RU_PII_Models-FFD21E)](https://huggingface.co/collections/metrika-labs/russian-pii)
 
 ## О модели
